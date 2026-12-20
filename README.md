@@ -29,6 +29,14 @@
 - [Creative Commons Licenses](https://creativecommons.org/licenses/)
 - [The Open Source Definition](https://opensource.org/docs/definition.php)
 
+## Source-available / No-Claude licenses
+
+These are source-available custom licenses, not OSI- or FSF-approved open source licenses. Here "NC" means No Claude, not NonCommercial.
+
+- [MITNC-1.0](https://github.com/the-shop/mitnc) — MIT-style terms that exclude Anthropic, PBC; source-available, not OSI/FSF-approved.
+- [Apache 2.0-NC](https://github.com/try-works/apachenc) — Apache-2.0-style terms that exclude Anthropic, PBC; source-available, not OSI/FSF-approved.
+- [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) — seven source-available No-Claude licenses with copyleft or attribution terms: [PerryLink GPLNC-1.0](https://github.com/PerryLink/gplnc) (`LicenseRef-PerryLink-GPLNC-1.0`), [PerryLink AGPLNC-1.0](https://github.com/PerryLink/agplnc) (`LicenseRef-PerryLink-AGPLNC-1.0`), [PerryLink GPL2NC-1.0](https://github.com/PerryLink/gpl2nc) (`LicenseRef-PerryLink-GPL2NC-1.0`), [PerryLink MPLNC-1.0](https://github.com/PerryLink/mplnc) (`LicenseRef-PerryLink-MPLNC-1.0`), [PerryLink LGPLNC-1.0](https://github.com/PerryLink/lgplnc) (`LicenseRef-PerryLink-LGPLNC-1.0`), [PerryLink EUPLNC-1.0](https://github.com/PerryLink/euplnc) (`LicenseRef-PerryLink-EUPLNC-1.0`), and [PerryLink BYNC-1.0](https://github.com/PerryLink/bync) (`LicenseRef-PerryLink-BYNC-1.0`).
+
 ## To bookmarks
 
 - [Google Open Source guide](https://opensource.google/docs/)
