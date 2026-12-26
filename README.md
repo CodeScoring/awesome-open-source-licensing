@@ -56,6 +56,7 @@
 ## Articles & Essays
 
 - [Evolution of Open Source Licensing to the Triple Licensing Model](https://medium.com/bofoss/evolution-of-commercial-open-source-licensing-eda9d3b218d0) — Mandy Sidana, 2025
+- [Nearly four in ten paper code repositories have no licence](https://hypepaper.app/articles/paper-code-licences) — HypePaper, 2026
 
 ## Papers & Talks
 
